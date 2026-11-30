@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Suite]" verbose="0">
+  <test thread-count="2" parallel="tests" name="AndroidDevice2Test(failed)" verbose="0">
+    <parameter name="deviceName" value="emulator-5556"/>
+    <parameter name="systemPort" value="8202"/>
+    <classes>
+      <class name="testCases.AddToCart">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+          <include name="AddToCartTest"/>
+        </methods>
+      </class> <!-- testCases.AddToCart -->
+      <class name="testCases.ShopSelectingUnitedStates">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+          <include name="ShopSelectingUnitedStatesTest"/>
+        </methods>
+      </class> <!-- testCases.ShopSelectingUnitedStates -->
+      <class name="testCases.ValidateToastMessage">
+        <methods>
+          <include name="ValidateToastMessageTest"/>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+        </methods>
+      </class> <!-- testCases.ValidateToastMessage -->
+      <class name="testCases.LetsShop">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+          <include name="LetsShopTest"/>
+        </methods>
+      </class> <!-- testCases.LetsShop -->
+      <class name="testCases.LaunchApp">
+        <methods>
+          <include name="tearDown"/>
+          <include name="LaunchAppTest"/>
+          <include name="ConfigureAppium"/>
+        </methods>
+      </class> <!-- testCases.LaunchApp -->
+      <class name="testCases.TermsAndConditions">
+        <methods>
+          <include name="tearDown"/>
+          <include name="TermsAndConditionsTest"/>
+          <include name="ConfigureAppium"/>
+        </methods>
+      </class> <!-- testCases.TermsAndConditions -->
+    </classes>
+  </test> <!-- AndroidDevice2Test(failed) -->
+  <test thread-count="2" parallel="tests" name="AndroidDevice1Test(failed)" verbose="0">
+    <parameter name="deviceName" value="emulator-5554"/>
+    <parameter name="systemPort" value="8200"/>
+    <classes>
+      <class name="testCases.AddToCart">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+          <include name="AddToCartTest"/>
+        </methods>
+      </class> <!-- testCases.AddToCart -->
+      <class name="testCases.ShopSelectingUnitedStates">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+          <include name="ShopSelectingUnitedStatesTest"/>
+        </methods>
+      </class> <!-- testCases.ShopSelectingUnitedStates -->
+      <class name="testCases.ValidateToastMessage">
+        <methods>
+          <include name="ValidateToastMessageTest"/>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+        </methods>
+      </class> <!-- testCases.ValidateToastMessage -->
+      <class name="testCases.LetsShop">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+          <include name="LetsShopTest"/>
+        </methods>
+      </class> <!-- testCases.LetsShop -->
+      <class name="testCases.LaunchApp">
+        <methods>
+          <include name="tearDown"/>
+          <include name="LaunchAppTest"/>
+          <include name="ConfigureAppium"/>
+        </methods>
+      </class> <!-- testCases.LaunchApp -->
+      <class name="testCases.TermsAndConditions">
+        <methods>
+          <include name="tearDown"/>
+          <include name="TermsAndConditionsTest"/>
+          <include name="ConfigureAppium"/>
+        </methods>
+      </class> <!-- testCases.TermsAndConditions -->
+    </classes>
+  </test> <!-- AndroidDevice1Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

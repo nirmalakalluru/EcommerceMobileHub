@@ -1,0 +1,12 @@
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/pageObjects/BasePage.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/pageObjects/CartPage.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/pageObjects/FinalPurchasePage.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/pageObjects/HomePage.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/pageObjects/ProductPage.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/testBase/BaseClass.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/testCases/AddToCart.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/testCases/LaunchApp.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/testCases/LetsShop.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/testCases/ShopSelectingUnitedStates.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/testCases/TermsAndConditions.java
+/Users/nirmala/Workspaces/Oct2026Batch/EcommerceMobileHub/src/test/java/testCases/ValidateToastMessage.java
